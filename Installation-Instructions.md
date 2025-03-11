@@ -4,7 +4,7 @@
 
 Please use the [HarpIA Survey](../../HarpIA_Survey) repository.
 
-### Production and test environments: 
+### Production and test environments
 
 1. Set up [HarpIA Model Gateway](../../HarpIA_Model_Gateway) and take a note of its address.
 2. Upload the plugin to the server by using one of these methods:<br>
